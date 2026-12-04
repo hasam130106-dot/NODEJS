@@ -35,13 +35,13 @@ npm init -y
 ```
 
 
-### Bước 4: Viết chương trình
+### Bước 2: Viết chương trình
 
 Tạo file server.js và viết chương trình quản lý sản phẩm bằng Node.js và Express.
 
 Chương trình sử dụng mảng dữ liệu gồm 10 sản phẩm và xây dựng các đường dẫn xử lý yêu cầu.
 
-### Bước 5: Khởi chạy chương trình
+### Bước 3: Khởi chạy chương trình
 
 Mở Terminal và nhập lệnh:
 
@@ -118,5 +118,5 @@ Link Github:https://github.com/hasam130106-dot/NODEJS/tree/main/Bai04/Bt02
 
 Ứng dụng thực hiện được các chức năng hiển thị danh sách, xem chi tiết, tìm kiếm, lọc theo giá và xử lý trường hợp không tìm thấy sản phẩm.
 
-Đồng thời, đã thực hiện đưa mã nguồn lên GitHub và triển khai ứng dụng trên nền tảng hosting miễn phí.
+
 
