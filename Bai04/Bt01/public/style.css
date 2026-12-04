@@ -1,0 +1,39 @@
+
+body {
+  font-family: Arial;
+  background: #f0f4f8;
+  margin: 0;
+}
+
+nav {
+  background: #1769aa;
+  padding: 20px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 15px;
+}
+
+nav a:hover {
+  color: yellow;
+}
+
+.content {
+  background: white;
+  width: 70%;
+  margin: 50px auto;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+h1 {
+  color: #1769aa;
+}
+
+p {
+  font-size: 18px;
+}
