@@ -81,4 +81,4 @@ Link github: https://github.com/hasam130106-dot/NODEJS/tree/main/Bai04/Bt01
 
 ## KẾT LUẬN
 
-Qua bài thực hành, em đã biết cách sử dụng Node.js và Express để xây dựng website cá nhân, tạo các Route, thiết kế giao diện HTML/CSS, xử lý lỗi 404 và triển khai website lên hosting miễn phí.
+Qua bài thực hành, em đã biết cách sử dụng Node.js và Express để xây dựng website cá nhân, tạo các Route, thiết kế giao diện HTML/CSS, xử lý lỗi 404 .
