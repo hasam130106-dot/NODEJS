@@ -74,19 +74,6 @@ npm start
 
 ---
 
-## PHẦN 2. TRIỂN KHAI WEBSITE LÊN FREE HOST
-
-### 1. Khảo sát hosting miễn phí
-
-| Hosting | Đặc điểm |
-|---|---|
-| Render | Hỗ trợ Node.js |
-| Railway | Hỗ trợ Node.js |
-| Vercel | Hỗ trợ Node.js dạng serverless |
-
-Em lựa chọn Render để triển khai website.
-
-Website: https://render.com/
 
 ### 2. Các bước triển khai
 
@@ -99,14 +86,8 @@ Website: https://render.com/
 - Bước 7: Start Command: `npm start`.
 - Bước 8: Chọn Free và nhấn Deploy Web Service.
 - Bước 9: Chờ triển khai thành công.
-
-### 3. Kết quả triển khai
-
-![Website triển khai trên Render](images/render.png)
-
-**Link website:** DÁN LINK RENDER SAU KHI TRIỂN KHAI THÀNH CÔNG.
-
----
+  
+Link github: 
 
 ## KẾT LUẬN
 
