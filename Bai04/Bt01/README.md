@@ -75,17 +75,7 @@ npm start
 ---
 
 
-### 2. Các bước triển khai
 
-- Bước 1: Đưa source code lên GitHub.
-- Bước 2: Đăng nhập Render bằng GitHub.
-- Bước 3: Chọn New Web Service.
-- Bước 4: Chọn repository NodeJS.
-- Bước 5: Nhập Root Directory: `Bai04/Bt01`.
-- Bước 6: Build Command: `npm install`.
-- Bước 7: Start Command: `npm start`.
-- Bước 8: Chọn Free và nhấn Deploy Web Service.
-- Bước 9: Chờ triển khai thành công.
   
 Link github: https://github.com/hasam130106-dot/NODEJS/tree/main/Bai04/Bt01
 
