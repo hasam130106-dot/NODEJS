@@ -186,34 +186,6 @@ http://localhost:3000/api/tasks
 
 <img width="420" height="387" alt="image" src="https://github.com/user-attachments/assets/fcae5ae9-f70a-4154-8175-0f7423bf3810" />
 
-
-
-## 8. Triển khai ứng dụng trên Free Host
-
-Sử dụng Render để triển khai ứng dụng Node.js và MongoDB Atlas để lưu trữ dữ liệu trực tuyến.
-
-### Các bước triển khai
-
-1. Tạo tài khoản MongoDB Atlas.
-2. Tạo Database và lấy MongoDB Connection String.
-3. Đưa mã nguồn dự án lên GitHub.
-4. Truy cập https://render.com/
-5. Tạo Web Service mới và kết nối GitHub Repository.
-6. Cấu hình:
-   - Build Command: `npm install`
-   - Start Command: `npm start`
-7. Thêm biến môi trường trong Render:
-   - `MONGODB_URI`: Đường dẫn kết nối MongoDB Atlas.
-   - `PORT`: Để Render tự cấp cổng hoặc sử dụng cấu hình PORT phù hợp trong ứng dụng.
-8. Nhấn Deploy để triển khai ứng dụng.
-
-### Đường link ứng dụng sau khi triển khai
-
-- Link ứng dụng: CHƯA TRIỂN KHAI
-- Link API: CHƯA TRIỂN KHAI
-
-*Sau khi triển khai thành công, thay các dòng trên bằng URL Render thực tế.*
-
 ## 9. Kết luận
 
 Qua bài thực hành, em đã xây dựng được hệ thống API quản lý công việc sử dụng Node.js, Express.js và MongoDB. Qua đó hiểu rõ hơn về cách xây dựng RESTful API, tổ chức mã nguồn theo mô hình MVC, kết nối cơ sở dữ liệu và kiểm thử API bằng Postman.
