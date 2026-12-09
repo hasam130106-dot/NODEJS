@@ -1,0 +1,29 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Chi tiết sách</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <h1>📚 SÂM LIBRARY</h1>
+    <p>Thông tin chi tiết sách</p>
+  </header>
+
+  <main class="form-box">
+    <h2>Chi tiết quyển sách</h2>
+    <p><strong>Mã sách:</strong> <%= book.code %></p>
+    <p><strong>Tên sách:</strong> <%= book.name %></p>
+    <p><strong>Tác giả:</strong> <%= book.author %></p>
+    <p><strong>Thể loại:</strong> <%= book.category %></p>
+    <p><strong>Năm xuất bản:</strong> <%= book.year %></p>
+    <p><strong>Số lượng:</strong> <%= book.quantity %></p>
+    <a href="/" class="btn">Quay lại danh sách</a>
+    <a href="/edit/<%= book.id %>" class="btn secondary">Chỉnh sửa</a>
+  </main>
+
+  <footer>© 2026 SÂM LIBRARY</footer>
+</body>
+</html>

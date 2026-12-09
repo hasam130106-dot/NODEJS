@@ -1,0 +1,195 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  color: #263445;
+}
+
+header {
+  background: #173b67;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 30px;
+}
+
+header p {
+  margin-bottom: 0;
+}
+
+main {
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 3px 15px #00000010;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.btn, button {
+  display: inline-block;
+  border: none;
+  background: #1769aa;
+  color: white;
+  padding: 11px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn:hover, button:hover {
+  background: #104c80;
+}
+
+.secondary {
+  background: #64748b;
+}
+
+.search {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+input {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  margin-bottom: 14px;
+}
+
+.search input {
+  margin: 0;
+}
+
+.search a {
+  padding: 10px;
+  color: #1769aa;
+}
+
+.stats {
+  display: flex;
+  gap: 20px;
+  margin: 20px 0;
+}
+
+.stat {
+  flex: 1;
+  background: #e7f1fb;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.stat h2 {
+  color: #1769aa;
+  margin-bottom: 0;
+}
+
+.table-box {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 850px;
+}
+
+th {
+  background: #173b67;
+  color: white;
+}
+
+th, td {
+  padding: 13px 10px;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: left;
+}
+
+tr:hover {
+  background: #f1f7fc;
+}
+
+.actions {
+  white-space: nowrap;
+}
+
+.actions a {
+  color: #1769aa;
+  text-decoration: none;
+  margin-right: 7px;
+}
+
+.actions form {
+  display: inline;
+}
+
+.delete {
+  background: #dc3545;
+  padding: 7px 10px;
+}
+
+.delete:hover {
+  background: #a71d2a;
+}
+
+.form-box {
+  max-width: 650px;
+}
+
+.form-box label {
+  display: block;
+  margin-bottom: 7px;
+  font-weight: bold;
+}
+
+.form-box p {
+  line-height: 1.8;
+}
+
+.error {
+  color: #dc3545;
+  background: #ffe5e5;
+  padding: 12px;
+  border-radius: 6px;
+}
+
+.empty {
+  text-align: center;
+  padding: 25px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #64748b;
+}
+
+@media (max-width: 650px) {
+  main {
+    margin: 15px;
+    padding: 15px;
+  }
+
+  .top, .search, .stats {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SÂM LIBRARY</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <h1>📚 SÂM LIBRARY</h1>
+    <p>Hệ thống quản lý thư viện</p>
+  </header>
+
+  <main>
+    <div class="top">
+      <h2>Danh sách sách</h2>
+      <a href="/add" class="btn">+ Thêm sách</a>
+    </div>
+
+    <form action="/" method="GET" class="search">
+      <input name="keyword" value="<%= keyword %>" placeholder="Tìm mã sách, tên sách, tác giả...">
+      <button type="submit">Tìm kiếm</button>
+      <a href="/">Làm mới</a>
+    </form>
+
+    <div class="stats">
+      <div class="stat">
+        <span>Tổng số đầu sách</span>
+        <h2><%= books.length %></h2>
+      </div>
+      <div class="stat">
+        <span>Tổng số lượng sách</span>
+        <h2><%= books.reduce((sum, b) => sum + b.quantity, 0) %></h2>
+      </div>
+    </div>
+
+    <div class="table-box">
+      <table>
+        <thead>
+          <tr>
+            <th>Mã sách</th>
+            <th>Tên sách</th>
+            <th>Tác giả</th>
+            <th>Thể loại</th>
+            <th>Năm XB</th>
+            <th>Số lượng</th>
+            <th>Chức năng</th>
+          </tr>
+        </thead>
+        <tbody>
+          <% books.forEach(book => { %>
+            <tr>
+              <td><strong><%= book.code %></strong></td>
+              <td><%= book.name %></td>
+              <td><%= book.author %></td>
+              <td><%= book.category %></td>
+              <td><%= book.year %></td>
+              <td><%= book.quantity %></td>
+              <td class="actions">
+                <a href="/detail/<%= book.id %>">Xem</a>
+                <a href="/edit/<%= book.id %>">Sửa</a>
+                <form action="/delete/<%= book.id %>" method="POST" onsubmit="return confirm('Bạn có chắc muốn xóa sách này?')">
+                  <button type="submit" class="delete">Xóa</button>
+                </form>
+              </td>
+            </tr>
+          <% }) %>
+          <% if (books.length === 0) { %>
+            <tr><td colspan="7" class="empty">Không tìm thấy sách nào!</td></tr>
+          <% } %>
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+  <footer>© 2026 SÂM LIBRARY - Quản lý thư viện</footer>
+</body>
+</html>

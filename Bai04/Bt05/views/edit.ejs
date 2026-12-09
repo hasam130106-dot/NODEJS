@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title><%= book ? 'Sửa sách' : 'Thêm sách' %></title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <h1>📚 SÂM LIBRARY</h1>
+    <p>Quản lý thông tin sách</p>
+  </header>
+
+  <main class="form-box">
+    <h2><%= book ? 'Cập nhật sách' : 'Thêm sách mới' %></h2>
+
+    <% if (error) { %>
+      <p class="error"><%= error %></p>
+    <% } %>
+
+    <form action="<%= book && book.id ? '/edit/' + book.id : '/add' %>" method="POST">
+      <label>Mã sách</label>
+      <input name="code" required value="<%= book ? book.code : '' %>" placeholder="Ví dụ S011">
+
+      <label>Tên sách</label>
+      <input name="name" required value="<%= book ? book.name : '' %>" placeholder="Nhập tên sách">
+
+      <label>Tác giả</label>
+      <input name="author" required value="<%= book ? book.author : '' %>" placeholder="Nhập tên tác giả">
+
+      <label>Thể loại</label>
+      <input name="category" required value="<%= book ? book.category : '' %>" placeholder="Nhập thể loại">
+
+      <label>Năm xuất bản</label>
+      <input type="number" name="year" required min="1" max="2026" value="<%= book ? book.year : '' %>">
+
+      <label>Số lượng</label>
+      <input type="number" name="quantity" required min="0" value="<%= book ? book.quantity : '' %>">
+
+      <button type="submit" class="btn">Lưu thông tin</button>
+      <a href="/" class="btn secondary">Quay lại</a>
+    </form>
+  </main>
+
+  <footer>© 2026 SÂM LIBRARY</footer>
+</body>
+</html>
